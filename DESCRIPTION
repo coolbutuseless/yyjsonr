@@ -21,6 +21,7 @@ Description: A fast 'JSON' parser, generator and validator which converts 'JSON'
     This implementation wraps the 'yyjson' 'C' library which 
     is available from <https://github.com/ibireme/yyjson>.
 License: MIT + file LICENSE
+SystemRequirements: zlib
 URL: https://github.com/coolbutuseless/yyjsonr, https://coolbutuseless.github.io/package/yyjsonr/
 BugReports: https://github.com/coolbutuseless/yyjsonr/issues
 Encoding: UTF-8
